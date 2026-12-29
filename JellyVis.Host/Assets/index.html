@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <title>JellyVis</title>
+  <style>
+    html, body { margin: 0; padding: 0; background: #000; overflow: hidden; height: 100%; width: 100%; }
+    canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+    #status {
+      position: absolute;
+      bottom: 6px;
+      right: 8px;
+      max-width: 90%;
+      color: rgba(255,255,255,0.3);
+      background: transparent;
+      font-family: monospace;
+      font-size: 9px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      pointer-events: none;
+      z-index: 10;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="visualizerCanvas"></canvas>
+  <div id="status"></div>
+  <script>const _v=1772778222;</script>
+  <script src="butterchurn.min.js?v=1772778222"></script>
+  <script src="butterchurnPresets.min.js?v=1772778222"></script>
+  <script src="visualizer.js?v=1772778222"></script>
+</body>
+</html>
